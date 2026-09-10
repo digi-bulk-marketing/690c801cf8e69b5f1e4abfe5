@@ -1,9 +1,14 @@
 # Gniness Services
 
-- Rebranding ID: 690c801cf8e69b5f1e4abfe5
-- User ID: 690c7fc7f8e69b5f1e4ab5d8
-- App name: Gniness Services
-- Product name: Button Sender
+Gniness Services by Gniness Services.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/b8fbdb47-5f65-45d3-b1c0-8c125f314614.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/b8fbdb47-5f65-45d3-b1c0-8c125f314614.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/690c801cf8e69b5f1e4abfe5/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Gniness Services** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/690c801cf8e69b5f1e4abfe5/releases/latest) and reinstall.
